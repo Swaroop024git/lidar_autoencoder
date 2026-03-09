@@ -1,0 +1,23 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Sparse Convolutions (requires CUDA)
+spconv-cu118>=2.3.0  # Adjust cu version based on your CUDA (cu117, cu118, cu120, etc.)
+
+# Arithmetic Coding
+torchac>=0.9.3
+
+# Data Processing
+numpy<2.0  # Required for Open3D compatibility
+scipy>=1.10.0
+
+# Visualization
+open3d>=0.17.0
+
+# Training Utilities
+tqdm>=4.65.0
+
+# Optional: For development
+# matplotlib>=3.7.0
+# tensorboard>=2.12.0
